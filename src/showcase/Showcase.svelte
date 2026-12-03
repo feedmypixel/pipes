@@ -285,12 +285,12 @@
     <div class="inline">
       <span class="author-demo"><AuthorBadge author={demoAuthors.ada} /><code>photo</code></span>
       <span class="author-demo"><AuthorBadge author={demoAuthors.bot} /><code>bot</code></span>
-      <span class="author-demo"
-        ><AuthorBadge author={demoAuthors.initials} /><code>initials</code></span
-      >
-      <span class="author-demo"
-        ><AuthorBadge author={demoAuthors.grace} dense /><code>dense</code></span
-      >
+      <span class="author-demo">
+        <AuthorBadge author={demoAuthors.initials} /><code>initials</code>
+      </span>
+      <span class="author-demo">
+        <AuthorBadge author={demoAuthors.grace} dense /><code>dense</code>
+      </span>
       <span class="author-demo">
         <AuthorBadge author={{ login: 'nolink', name: 'No profile' }} /><code>no link</code>
       </span>

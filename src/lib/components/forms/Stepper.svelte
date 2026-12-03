@@ -22,9 +22,9 @@
 
 <span class="stepper">
   <button onclick={() => onchange(Math.max(min, value - step))} aria-label={decLabel}>−</button>
-  <span class="val"
-    >{value}{#if unit}<small>{unit}</small>{/if}</span
-  >
+  <span class="val">
+    {value}{#if unit}<small>{unit}</small>{/if}
+  </span>
   <button onclick={() => onchange(value + step)} aria-label={incLabel}>+</button>
 </span>
 

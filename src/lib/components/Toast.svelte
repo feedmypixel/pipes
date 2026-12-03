@@ -22,8 +22,10 @@
         onclick={() => {
           action.run()
           onclose()
-        }}>{action.label}</button
+        }}
       >
+        {action.label}
+      </button>
     {/if}
   </div>
   <button class="toast-close" aria-label="Dismiss" onclick={onclose}><X size={14} /></button>
