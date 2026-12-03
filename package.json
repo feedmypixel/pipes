@@ -83,7 +83,7 @@
     "web-ext": "10.8.0"
   },
   "dependencies": {
-    "@lucide/svelte": "1.57.0",
+    "@lucide/svelte": "1.81.0",
     "pino": "10.4.0"
   }
 }
