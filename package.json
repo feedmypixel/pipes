@@ -66,11 +66,11 @@
     "eslint-plugin-svelte": "3.23.1",
     "globals": "17.13.0",
     "husky": "9.1.7",
-    "lint-staged": "17.6.0",
+    "lint-staged": "17.6.3",
     "playwright": "1.64.1",
     "prettier": "3.9.10",
     "prettier-plugin-svelte": "4.1.1",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "stylelint": "17.16.0",
     "stylelint-config-standard": "40.0.0",
     "svelte": "5.57.3",
@@ -83,7 +83,7 @@
     "web-ext": "10.7.0"
   },
   "dependencies": {
-    "@lucide/svelte": "1.57.0",
+    "@lucide/svelte": "1.81.0",
     "pino": "10.4.0"
   }
 }
