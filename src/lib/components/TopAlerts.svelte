@@ -34,8 +34,10 @@
       <button
         class="issue-link"
         aria-label="Replace token for {issue.label}"
-        onclick={() => onReplaceToken(issue.id)}>Replace token</button
+        onclick={() => onReplaceToken(issue.id)}
       >
+        Replace token
+      </button>
     </div>
   {:else}
     <button class="issue" onclick={onOpenSettings} title="Open settings to reconnect">

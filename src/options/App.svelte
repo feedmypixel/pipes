@@ -511,8 +511,10 @@
                           {#if watchedIds.has(repo.id)}<Check size={11} />{/if}
                         </span>
                         <span class="repo-name">{repo.name}</span>
-                        <span class="repo-branch"><GitBranch size={13} /> {repo.defaultBranch}</span
-                        >
+                        <span class="repo-branch">
+                          <GitBranch size={13} />
+                          {repo.defaultBranch}
+                        </span>
                       </button>
                     {/each}
                   </div>
@@ -530,8 +532,9 @@
         <div class="set-row">
           <span class="setting-item">
             <span class="title">Poll interval</span>
-            <span class="description">How often Pipes checks (minimum {MIN_POLL_MINUTES} min).</span
-            >
+            <span class="description">
+              How often Pipes checks (minimum {MIN_POLL_MINUTES} min).
+            </span>
           </span>
           <Stepper
             value={settings.pollMinutes}
@@ -559,10 +562,9 @@
 
     <p class="security">
       <MessageIcon variant="lock" size={18} />
-      <span
-        >Tokens are stored <b>locally on this device</b>, used read-only, and never synced or
-        logged.</span
-      >
+      <span>
+        Tokens are stored <b>locally on this device</b>, used read-only, and never synced or logged.
+      </span>
     </p>
   </main>
 </div>

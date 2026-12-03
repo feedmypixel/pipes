@@ -59,8 +59,9 @@
 <div class="filters">
   <div class="scope-wrap">
     <div class="scope" role="group" aria-label="Show whose pull requests and merge requests">
-      <button class="seg" aria-pressed={scope === 'all'} onclick={() => (scope = 'all')}>All</button
-      >
+      <button class="seg" aria-pressed={scope === 'all'} onclick={() => (scope = 'all')}>
+        All
+      </button>
       <button class="seg" aria-pressed={scope === 'mine'} onclick={() => (scope = 'mine')}>
         <UserRound size={13} />
         <span>Mine</span>
