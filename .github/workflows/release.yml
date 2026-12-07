@@ -96,6 +96,7 @@ jobs:
         run: |
           pnpm exec web-ext sign \
             --channel=listed \
+            --approval-timeout=0 \
             --api-key="$AMO_JWT_ISSUER" \
             --api-secret="$AMO_JWT_SECRET" \
             --source-dir=dist-firefox
