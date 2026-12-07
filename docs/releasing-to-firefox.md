@@ -56,7 +56,8 @@ git push --follow-tags origin main # the tag fires .github/workflows/release.yml
 
 The `submit-firefox` job builds `dist-firefox/` and runs `web-ext sign --channel=listed` to submit
 the new version to AMO (gated on the `AMO_*` secrets, like the Chrome step is on `CWS_*`). The first
-run creates the add-on from `gecko.id`; later runs add a version. AMO's human review gates going live.
+run creates the add-on from `gecko.id`; later runs add a version. AMO's human review gates going live;
+`--approval-timeout=0` stops the job waiting for it, so green means submitted, not approved.
 
 ### First listing (one-time, in the dashboard)
 
