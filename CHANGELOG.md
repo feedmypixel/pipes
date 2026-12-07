@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.8.0](https://github.com/feedmypixel/pipes/compare/v1.7.0...v1.8.0) (2026-12-07)
+
+### Features
+
+- **store:** rename to "Pipes: GitHub Actions & GitLab CI status" ([#202](https://github.com/feedmypixel/pipes/issues/202)) ([6fad8bc](https://github.com/feedmypixel/pipes/commit/6fad8bc1417b87cc3417ccebf9b2b6781da07765))
+
 ## [1.7.0](https://github.com/feedmypixel/pipes/compare/v1.6.0...v1.7.0) (2026-10-24)
 
 ### Features
