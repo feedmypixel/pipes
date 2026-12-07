@@ -9,7 +9,7 @@ the shipped zip (it's internal). See also [`releasing-to-chrome-web-store.md`](r
 ## Store Listing
 
 **Extension Name**
-Pipes: watch your CI/CD pipelines
+Pipes: GitHub Actions & GitLab CI status
 
 **Short Description** (≤132 chars)
 Watch GitHub Actions and GitLab CI/CD pipeline status across the repos you care about.

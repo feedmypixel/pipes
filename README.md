@@ -4,9 +4,11 @@ Chrome (Manifest V3) extension to watch **GitHub Actions** and **GitLab CI/CD**
 pipeline status across the repos you care about, at a glance, without leaving a
 tab open on the pipelines page. **Loud when the default branch breaks.**
 
-> Status: **working.** Background engine + popup / side panel / options are built (UI recreated
-> from the bundles in [`design/`](design/)). Polishing toward a Chrome Web Store release — see
-> [`docs/releasing-to-chrome-web-store.md`](docs/releasing-to-chrome-web-store.md).
+[![Install for Chrome](https://img.shields.io/badge/Chrome-Install-3194FC?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/pipes-watch-your-cicd-pip/aoijidjpiiphnblbeddcmmfkbdildnpl?utm_source=github)
+[![Install for Firefox](https://img.shields.io/badge/Firefox-Install-3194FC?logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/firefox/addon/pipes/?utm_source=github)
+
+> Status: **published** on the Chrome Web Store and Firefox Add-ons. See
+> [How I built it](https://feedmypixel.com/pipes) for the story behind it.
 
 ## Contents
 

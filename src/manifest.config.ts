@@ -6,7 +6,7 @@ const isFirefox = process.env.TARGET === 'firefox'
 
 export default defineManifest({
   manifest_version: 3,
-  name: 'Pipes: watch your CI/CD pipelines',
+  name: 'Pipes: GitHub Actions & GitLab CI status',
   version,
   description:
     'Watch GitHub Actions and GitLab CI/CD pipeline status across the repos you care about.',
