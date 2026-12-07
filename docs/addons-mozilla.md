@@ -10,7 +10,7 @@ shared; AMO-only fields (license, categories, reviewer notes) are called out. Re
 ## Listing
 
 **Name**
-Pipes: watch your CI/CD pipelines
+Pipes: GitHub Actions & GitLab CI status
 
 **Add-on URL slug** (≤30 chars)
 pipes
