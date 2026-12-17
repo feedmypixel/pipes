@@ -1,5 +1,6 @@
 import { render } from 'vitest-browser-svelte'
 import ChangeRow from './ChangeRow.svelte'
+import { coverWithStickyHeader, elementAtCentreOf } from './stacking-test-support'
 import type { Change } from '../../providers/types'
 
 function change(overrides: Partial<Change> = {}): Change {
@@ -65,5 +66,11 @@ describe('ChangeRow', () => {
     expect(screen.container.querySelector('a.author')?.getAttribute('href')).toBe(
       'https://github.com/sam'
     )
+  })
+
+  test('author avatar stays below a sticky header overlapping it', async () => {
+    const screen = await render(ChangeRow, { props: { change: change() } })
+    const header = coverWithStickyHeader(screen.container)
+    expect(elementAtCentreOf(screen.container.querySelector('.avatar'))).toBe(header)
   })
 })
