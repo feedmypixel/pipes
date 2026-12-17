@@ -51,6 +51,7 @@
 <style>
   .row {
     position: relative;
+    isolation: isolate;
     display: grid;
     grid-template-columns: auto 1fr;
     align-items: start;

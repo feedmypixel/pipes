@@ -1,5 +1,6 @@
 import { render } from 'vitest-browser-svelte'
 import Row from './Row.svelte'
+import { coverWithStickyHeader, elementAtCentreOf } from './stacking-test-support'
 import type { Pipeline } from '../../providers/types'
 
 function pipeline(overrides: Partial<Pipeline> = {}): Pipeline {
@@ -57,5 +58,13 @@ describe('Row', () => {
     })
     const author = screen.container.querySelector('a.author') as HTMLAnchorElement
     expect(author.getAttribute('href')).toBe('https://github.com/pusher')
+  })
+
+  test('author avatar stays below a sticky header overlapping it', async () => {
+    const screen = await render(Row, {
+      props: { pipeline: pipeline({ attribution: { login: 'pusher' } }) }
+    })
+    const header = coverWithStickyHeader(screen.container)
+    expect(elementAtCentreOf(screen.container.querySelector('.avatar'))).toBe(header)
   })
 })
