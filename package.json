@@ -60,7 +60,7 @@
     "@vitest/browser-playwright": "4.1.12",
     "@vitest/coverage-v8": "4.1.12",
     "commit-and-tag-version": "13.5.0",
-    "eslint": "10.15.0",
+    "eslint": "10.17.0",
     "eslint-config-prettier": "10.1.9",
     "eslint-plugin-security": "4.2.1",
     "eslint-plugin-svelte": "3.24.1",
@@ -80,7 +80,7 @@
     "vite": "8.4.0",
     "vitest": "4.1.12",
     "vitest-browser-svelte": "3.1.0",
-    "web-ext": "10.8.0"
+    "web-ext": "10.10.0"
   },
   "dependencies": {
     "@lucide/svelte": "1.81.0",
