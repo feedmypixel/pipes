@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.8.1](https://github.com/feedmypixel/pipes/compare/v1.8.0...v1.8.1) (2026-12-18)
+
+### Bug Fixes
+
+- **rows:** keep author avatars below sticky headers ([#205](https://github.com/feedmypixel/pipes/issues/205)) ([9f75acf](https://github.com/feedmypixel/pipes/commit/9f75acfc7c09e589e3e8b97f73f3546b1bc3902a))
+
 ## [1.8.0](https://github.com/feedmypixel/pipes/compare/v1.7.0...v1.8.0) (2026-12-07)
 
 ### Features
