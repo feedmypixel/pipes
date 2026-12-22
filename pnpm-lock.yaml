@@ -15,8 +15,8 @@ importers:
   .:
     dependencies:
       '@lucide/svelte':
-        specifier: 1.81.0
-        version: 1.81.0(svelte@5.59.2(@typescript-eslint/types@8.74.0))
+        specifier: 1.92.0
+        version: 1.92.0(svelte@5.59.2(@typescript-eslint/types@8.74.0))
       pino:
         specifier: 10.4.0
         version: 10.4.0
@@ -70,8 +70,8 @@ importers:
         specifier: 9.1.7
         version: 9.1.7
       lint-staged:
-        specifier: 17.6.3
-        version: 17.6.3
+        specifier: 17.7.0
+        version: 17.7.0
       playwright:
         specifier: 1.65.1
         version: 1.65.1
@@ -541,8 +541,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@lucide/svelte@1.81.0':
-    resolution: {integrity: sha512-q8rljlyKNiZP6oYt4gQkUQQ1K3QsKHS/uCv7TjaRgxW8cY+S9i0+VW32DiH5RTDQgnlZBaZf2qklL1Dj/0J/qw==}
+  '@lucide/svelte@1.92.0':
+    resolution: {integrity: sha512-dcz3GF3CRZ16nEGV4wp8XwZNvoJLr8ccqKu3+XSn2DlYbWU6AL7C1CfCGfz9txtKX/REC9D+M5fBby5piY/Big==}
     peerDependencies:
       svelte: ^5
 
@@ -1963,8 +1963,8 @@ packages:
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
 
-  lint-staged@17.6.3:
-    resolution: {integrity: sha512-MuBskhLFmGK37UlEVMRS5GrMEE3lDZsnCuI9jF0zlxJ+sTSeNiTKaPcx3ewVmAHYXQmrQZapeVuC1RMpDARWsQ==}
+  lint-staged@17.7.0:
+    resolution: {integrity: sha512-Sd6NxkMgy7tSRicpCTSUWxnE6gIdAdaZvHGqo/AVlhkosx5YbN+TGAY5Vz8qMn/4KKTceXRQidrkYd6paMybRw==}
     engines: {node: '>=22.22.1'}
     hasBin: true
 
@@ -3333,7 +3333,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@lucide/svelte@1.81.0(svelte@5.59.2(@typescript-eslint/types@8.74.0))':
+  '@lucide/svelte@1.92.0(svelte@5.59.2(@typescript-eslint/types@8.74.0))':
     dependencies:
       svelte: 5.59.2(@typescript-eslint/types@8.74.0)
 
@@ -4754,7 +4754,7 @@ snapshots:
 
   lines-and-columns@1.2.4: {}
 
-  lint-staged@17.6.3:
+  lint-staged@17.7.0:
     dependencies:
       picomatch: 4.0.7
       string-argv: 0.4.0
